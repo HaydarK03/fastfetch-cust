@@ -1,0 +1,18 @@
+{
+  "compositor": "fastfetch",
+  "upstream_package": "fastfetch",
+  "custom_package_name": "fastfetch",
+  "arch": ["x86_64"],
+  "pkgdesc": "Repackaged fastfetch binary with custom default config",
+  "url": "https://github.com/fastfetch-cli/fastfetch",
+  "license": ["MIT"],
+  "provides": ["fastfetch"],
+  "conflicts": ["fastfetch"],
+  "replaces": ["fastfetch"],
+  "depends": [],
+  "optdepends": [],
+  "config_mappings": {
+    "config/config.jsonc": "/etc/xdg/fastfetch/config.jsonc",
+    "config/logo.txt": "/etc/xdg/fastfetch/logo.txt"
+  }
+}
