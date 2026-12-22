@@ -36,8 +36,8 @@ source=("${pkgname}-${pkgver}.tar.gz::${url}/archive/refs/tags/${pkgver}.tar.gz"
         'config.jsonc'
         'logo.txt')
 sha256sums=('56c00419319b5d5ea33c927da7977c08fcbf52e4a330d83cbd146d653482d71e'
-            'SKIP'
-            'SKIP')
+            'b3f8d28a2f2491d9df9d3618727a8d7d077c53fdb9665b642e75538fe017be9c'
+            '2ea614687271300078f8c17e4d48867effbec8c94f7066d14dfabb74a43b1d92')
 
 build() {
 	cmake -B build -S "${pkgname}-${pkgver}" \
