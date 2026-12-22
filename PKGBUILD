@@ -39,6 +39,8 @@ sha256sums=('56c00419319b5d5ea33c927da7977c08fcbf52e4a330d83cbd146d653482d71e'
             'b3f8d28a2f2491d9df9d3618727a8d7d077c53fdb9665b642e75538fe017be9c'
             '2ea614687271300078f8c17e4d48867effbec8c94f7066d14dfabb74a43b1d92')
 
+validpgpkey=('7581E1F575145315252F2351A256F49F490C30E1')
+
 build() {
 	cmake -B build -S "${pkgname}-${pkgver}" \
 		-DCMAKE_BUILD_TYPE='RelWithDebInfo' \
