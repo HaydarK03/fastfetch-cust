@@ -42,6 +42,7 @@ sha256sums=('56c00419319b5d5ea33c927da7977c08fcbf52e4a330d83cbd146d653482d71e'
 validpgpkeys=('7581E1F575145315252F2351A256F49F490C30E1')
 
 build() {
+    echo "building ${_upstream}"
 	cmake -B build -S "${pkgname}-${pkgver}" \
 		-DCMAKE_BUILD_TYPE='RelWithDebInfo' \
 		-DCMAKE_INSTALL_PREFIX='/usr' \
@@ -72,10 +73,12 @@ build() {
 }
 
 check() {
+    echo "running tests"
 	ctest --test-dir build --output-on-failure
 }
 
 package() {
+    echo "installing ${_upstream}"
 	DESTDIR="${pkgdir}" cmake --install build
 
 	# Konfigurasi kustom (berlaku untuk semua user)
